@@ -19,16 +19,16 @@ body::before {content:"";position:fixed;inset:0;pointer-events:none;z-index:0;ba
 @media (max-width: 1023px) and (max-aspect-ratio: 2/3) {
   .enable-banner #banner-wrapper {
     top: 0 !important;
-    height: 55vh;
-    transform: none;
+    height: 55vh !important;
+    transform: none !important;
   }
   .enable-banner #banner {
-    height: 100%;
-    transform: none;
+    height: 100% !important;
+    transform: none !important;
   }
   .enable-banner #main-grid {
     margin-top: 20vh;
-    transform: none;
+    transform: none !important;
   }
   #navbar > .card-base { background-position: center top; }
 }
