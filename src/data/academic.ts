@@ -1,4 +1,4 @@
-export const profile = {name:"ZhangYida",englishName:"Yida Zhang",role:"博士在读",institution:"北京科技大学 · USTB",tagline:"探索高效智能，也收藏微小的美好。",introduction:"我是 ZhangYida，北京科技大学（USTB）计算机科学与技术专业博士研究生。我的研究方向包括边缘计算、大模型推理加速与 IoT。",email:"ustbzyd@163.com",avatar:"/images/ikaros-avatar-watermelon.webp",interests:["边缘计算","大模型推理加速","IoT"]};
+export const profile = {name:"ZhangYida",englishName:"Yida Zhang",role:"博士在读",institution:"北京科技大学 · USTB",tagline:"探索高效智能，也收藏微小的美好。",introduction:"我是 ZhangYida，北京科技大学（USTB）计算机科学与技术专业博士研究生。我的研究方向包括边缘计算、大模型推理加速与 IoT。",email:"ustbzyd@163.com",avatar:"/images/ikaros-avatar-doodle.webp",interests:["边缘计算","大模型推理加速","IoT"]};
 export interface Publication {id:string;title:string;authors:string[];year:number;date:string;venue:string;status:"preprint"|"accepted"|"published";selected:boolean;summary:string;abstract:string;url?:string;linkLabel?:string;photos?:{src:string;alt:string;caption:string;width:number;height:number}[];pdf?:string;code?:string;project?:string;bibtex:string;}
 const authors=["Yida Zhang","Zhiyong Gao","Shuaibing Yue","Jie Li","Rui Wang"];
 const entries = [
