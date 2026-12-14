@@ -16,3 +16,19 @@ body::before {content:"";position:fixed;inset:0;pointer-events:none;z-index:0;ba
 
 @media (max-aspect-ratio: 2/3) { #banner img { object-position: center 60% !important; } }
 @media (min-aspect-ratio: 21/10) { .is-home #banner img { object-fit: fill; } }
+@media (max-width: 1023px) and (max-aspect-ratio: 2/3) {
+  .enable-banner #banner-wrapper {
+    top: 0 !important;
+    height: 55vh;
+    transform: none;
+  }
+  .enable-banner #banner {
+    height: 100%;
+    transform: none;
+  }
+  .enable-banner #main-grid {
+    margin-top: 20vh;
+    transform: none;
+  }
+  #navbar > .card-base { background-position: center top; }
+}
