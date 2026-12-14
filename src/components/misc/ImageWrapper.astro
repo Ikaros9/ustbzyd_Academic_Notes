@@ -4,6 +4,7 @@ import path from "node:path";
 interface Props {
 	id?: string;
 	src: string;
+	portraitSrc?: string;
 	class?: string;
 	alt?: string;
 	position?: string;
@@ -13,7 +14,7 @@ interface Props {
 import { Image } from "astro:assets";
 import { url } from "../../utils/url-utils";
 
-const { id, src, alt, position = "center", basePath = "/" } = Astro.props;
+const { id, src, portraitSrc, alt, position = "center", basePath = "/" } = Astro.props;
 const className = Astro.props.class;
 
 const isLocal = !(
@@ -50,6 +51,8 @@ const imageStyle = `object-position: ${position}`;
 <div id={id} class:list={[className, 'overflow-hidden relative']}>
     <div class="transition absolute inset-0 dark:bg-black/10 bg-opacity-50 pointer-events-none"></div>
     {isLocal && img && <Image src={img} alt={alt || ""} class={imageClass} style={imageStyle}/>}
-    {!isLocal && <img decoding="async" loading={id === "banner" || src.includes("ikaros-avatar") ? "eager" : "lazy"} fetchpriority={id === "banner" ? "high" : "auto"} src={isPublic ? url(src) : src} alt={alt || ""} class={imageClass} style={imageStyle}/>}
+    {!isLocal && <picture class="contents">
+    {portraitSrc && <source media="(max-aspect-ratio: 2/3)" srcset={url(portraitSrc)} />}
+    <img decoding="async" loading={id === "banner" || src.includes("ikaros-avatar") ? "eager" : "lazy"} fetchpriority={id === "banner" ? "high" : "auto"} src={isPublic ? url(src) : src} alt={alt || ""} class={imageClass} style={imageStyle}/></picture>}
 </div>
 

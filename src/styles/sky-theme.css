@@ -1,11 +1,11 @@
-/* Summer coast and seafoam backgrounds. Keep text cards opaque. */
+/* Watercolor meadow backgrounds. Keep text cards opaque. */
 body {background-image:radial-gradient(ellipse at 8% 45%,rgba(157,230,202,.35),transparent 42%),radial-gradient(ellipse at 95% 75%,rgba(149,213,240,.32),transparent 45%),linear-gradient(145deg,#edfaff,#eaf8fa 55%,#effbf3);background-attachment:fixed;}
-body::before {content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(249,251,241,.80),rgba(255,251,234,.87)),url('/ustbzyd_Academic_Notes/images/crayon-coast.webp');background-position:center;background-size:cover;}
-#navbar>.card-base {background:linear-gradient(110deg,rgba(255,252,239,.89),rgba(235,250,255,.88)),url('/ustbzyd_Academic_Notes/images/crayon-coast.webp') center 35%/cover;border:1px solid rgba(151,209,206,.28);box-shadow:0 5px 25px rgba(111,99,155,.08);backdrop-filter:blur(14px);}
+body::before {content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(248,252,249,.52),rgba(253,251,244,.64)),url('/ustbzyd_Academic_Notes/images/cloud-meadow.webp');background-position:center;background-size:cover;}
+#navbar>.card-base {background:linear-gradient(110deg,rgba(255,253,247,.75),rgba(237,250,252,.70)),url('/ustbzyd_Academic_Notes/images/cloud-meadow.webp') center 35%/cover;border:1px solid rgba(151,209,206,.28);box-shadow:0 5px 25px rgba(111,99,155,.08);backdrop-filter:blur(14px);}
 #navbar>.absolute {background:transparent;}
 :root.dark body {background-image:linear-gradient(145deg,#171622,#1a202e 55%,#251c2c);}
-:root.dark body::before {background-image:linear-gradient(rgba(13,30,42,.90),rgba(14,32,38,.95)),url('/ustbzyd_Academic_Notes/images/crayon-coast.webp');}
-:root.dark #navbar>.card-base {background:linear-gradient(110deg,rgba(20,42,50,.96),rgba(27,35,49,.96)),url('/ustbzyd_Academic_Notes/images/crayon-coast.webp') center/cover;border-color:rgba(186,169,215,.15);}
+:root.dark body::before {background-image:linear-gradient(rgba(13,30,42,.90),rgba(14,32,38,.95)),url('/ustbzyd_Academic_Notes/images/cloud-meadow.webp');}
+:root.dark #navbar>.card-base {background:linear-gradient(110deg,rgba(20,42,50,.96),rgba(27,35,49,.96)),url('/ustbzyd_Academic_Notes/images/cloud-meadow.webp') center/cover;border-color:rgba(186,169,215,.15);}
 /* Explicit text tokens used by academic components in both themes. */
 :root {--text-90:#292738;--text-75:#565269;--text-50:#78718a;}
 :root.dark {--text-90:#eeeaf6;--text-75:#cdc5dc;--text-50:#a89dbb;}
@@ -13,3 +13,6 @@ body::before {content:"";position:fixed;inset:0;pointer-events:none;z-index:0;ba
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
+
+@media (max-aspect-ratio: 2/3) { #banner img { object-position: center 60% !important; } }
+@media (min-aspect-ratio: 21/10) { .is-home #banner img { object-fit: fill; } }
